@@ -8,3 +8,7 @@ Por aquí dejo los enlaces a los documentos usados durante estas primeras semana
 **[TABLA COMPRA MATERIALES](https://docs.google.com/spreadsheets/d/1Hs281vpEInVtOakdjxXYxmpDx9vcVCfpQAQXErrnd30/edit?gid=0#gid=0)**
 
 **[PRIMERA PROPUESTA COMPONENTES ELECTRÓNICOS AITANA](https://docs.google.com/document/d/1iJkKaKL_mdbeUOkJWinTmipjSw6fH7D0gL9sXXKap20/edit?tab=t.0)**
+
+**[DIARIO DE TRABAJO](https://docs.google.com/document/d/1IxkcZg-ML0nkHMtlQ6EXT2BTHQJVKvUix9OXIg9nWaE/edit?usp=sharing)**
+
+**[ACTA REUNIÓN](https://docs.google.com/document/d/1VrHAThD54004bK9WTtNyIqY0W6aqlG7uXPTCStdSiBo/edit?tab=t.0)**
